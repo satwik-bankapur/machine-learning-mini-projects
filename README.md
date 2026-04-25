@@ -51,3 +51,13 @@ pip install scikit-learn pandas numpy matplotlib seaborn tensorflow jupyter
 
 # Open any notebook
 jupyter notebook
+
+
+
+Skills Demonstrated
+Supervised learning (regression + classification)
+Deep learning (CNNs, batch norm, dropout)
+Feature engineering and data preprocessing
+Model evaluation (confusion matrices, classification reports)
+Handling imbalanced datasets
+
